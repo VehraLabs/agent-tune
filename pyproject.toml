@@ -17,7 +17,7 @@ classifiers = [
 dependencies = ["pyserial>=3.5,<4"]
 
 [project.optional-dependencies]
-mcp = ["mcp>=2,<3"]
+mcp = ["mcp>=2.4.0,<3"]
 
 [project.scripts]
 agent-tune = "agent_tune.cli:main"
